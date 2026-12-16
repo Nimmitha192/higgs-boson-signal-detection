@@ -1,0 +1,36 @@
+LightGBM - HIGGS Boson Signal Detection
+==========================================
+
+Optimization
+------------
+Optimization method: Optuna
+Study name: LightGBM_HIGGS_Optimization
+Completed trials: 12
+Best trial number: 11
+
+Best validation ROC-AUC
+----------------------
+0.8348955386869297
+
+Final test ROC-AUC
+------------------
+0.8349963975156982
+
+Best hyperparameters
+--------------------
+n_estimators: 631
+learning_rate: 0.05647953472069153
+num_leaves: 150
+max_depth: 8
+min_child_samples: 96
+subsample: 0.7008293254554794
+colsample_bytree: 0.8845134607544859
+reg_alpha: 0.9865514041807566
+reg_lambda: 0.3461802895424579
+
+Notes
+-----
+- The test ROC-AUC is the final evaluation result reported after training
+  the final model using the best Optuna parameters.
+- The test set should remain reserved for final evaluation, not hyperparameter tuning.
+- This report contains the confirmed summary values available from the conversation.
