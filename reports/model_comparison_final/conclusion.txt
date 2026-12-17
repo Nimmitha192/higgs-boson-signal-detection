@@ -1,0 +1,9 @@
+Ranking by test ROC-AUC:
+1. XGBoost: ROC-AUC 0.8548, accuracy 0.7711, F1-score 0.7929
+2. LightGBM: ROC-AUC 0.8350, accuracy 0.7529, F1-score 0.7765
+3. Random Forest: ROC-AUC 0.8116, accuracy 0.7327, F1-score 0.7606
+4. Decision Tree: ROC-AUC 0.7985, accuracy 0.7216, F1-score 0.7476
+5. Logistic Regression: ROC-AUC 0.7949, accuracy 0.7201, F1-score 0.7494
+
+The best model is XGBoost, with a test ROC-AUC of 0.8548.
+The largest difference between validation and test ROC-AUC is 0.0002, so the results are stable on unseen data.
