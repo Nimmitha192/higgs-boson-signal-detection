@@ -1,0 +1,19 @@
+Decision Tree - HIGGS Boson Signal Detection
+============================================
+
+Training records: 7,504,911
+Selection metric: validation ROC-AUC
+Actual depth: 18
+Leaves: 17,940
+
+Best hyperparameters
+criterion: gini
+max_depth: 18
+min_samples_leaf: 200
+random_state: 42
+
+Scores
+            Accuracy  Precision  Recall      F1  ROC-AUC  PR-AUC (AP)
+Train         0.7360     0.7497  0.7723  0.7609   0.8156       0.8382
+Validation    0.7214     0.7370  0.7582  0.7474   0.7984       0.8221
+Test          0.7216     0.7370  0.7586  0.7476   0.7985       0.8218
