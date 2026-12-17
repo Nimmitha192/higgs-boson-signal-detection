@@ -1,0 +1,6 @@
+{
+    "criterion": "gini",
+    "max_depth": 18,
+    "min_samples_leaf": 200,
+    "random_state": 42
+}
